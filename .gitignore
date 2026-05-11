@@ -1,0 +1,78 @@
+# === Dependencies ===
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# === Lockfiles (use pnpm only) ===
+package-lock.json
+yarn.lock
+
+# === Environment Variables ===
+.env
+.env.*
+!.env.example
+
+# === Frontend (Next.js) ===
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# === Backend (NestJS) ===
+backend/dist/
+backend/build/
+backend/coverage/
+backend/.nyc_output/
+
+# === Logs ===
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# === Testing ===
+coverage/
+.nyc_output/
+
+# === IDEs and Editors ===
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Temporary ===
+.temp/
+.tmp/
+*.pid
+*.seed
+*.pid.lock
+
+# === Runtime Data ===
+pids/
+
+# === Diagnostic Reports ===
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# === Vercel ===
+.vercel
